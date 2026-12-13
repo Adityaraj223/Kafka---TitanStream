@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+cp="titan-interview/target/classes:titan-protocol/target/classes:titan-storage/target/classes:titan-network/target/classes:titan-broker/target/classes:titan-client/target/classes"
+exec java -Djava.net.preferIPv4Stack=true -cp "$cp" io.titanstream.InterviewServer "$@"

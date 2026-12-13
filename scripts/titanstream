@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+cp="titan-protocol/target/classes:titan-storage/target/classes:titan-network/target/classes:titan-broker/target/classes:titan-client/target/classes"
+if [[ "${1:-}" == server ]]; then
+ shift
+ exec java -cp "$cp" io.titanstream.Broker "$@"
+else
+ exec java -cp "$cp" io.titanstream.TitanClient "$@"
+fi

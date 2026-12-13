@@ -1,0 +1,9 @@
+.openai/
+.sites-runtime/
+node_modules/
+.next/
+out/
+share/
+*.tsbuildinfo
+.env*
+*.log

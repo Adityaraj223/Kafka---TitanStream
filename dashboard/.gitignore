@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+share/
+*.tsbuildinfo
+.env*
+.sites-runtime/
+.vercel/
+next-env.d.ts
+*.log
